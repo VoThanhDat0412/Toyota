@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🪶 Mặc định toàn trang: dùng Quicksand */
+* {
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* 🎯 Riêng font Navbar */
+.navbar-font {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 0.3px;
+  font-weight: 500;
+}
+
+/* ✨ Hiệu ứng underline chỉ khi hover */
+.nav-link {
+  position: relative;
+  display: inline-block;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #d12009; /* màu xanh Tailwind: blue-600 */
+  transition: width 0.3s ease-in-out;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* 🔵 Khi link active chỉ đổi màu, không underline */
+.nav-link.active {
+  color: #0a0909;
+}
+
+.nav-link.active::after {
+  width: 0%;
+}
+
+@layer components {
+  .custom-slider {
+    @apply flex justify-center items-center;
+  }
+
+  .custom-card {
+    @apply flex flex-col items-center;
+  }
+
+  .custom-arrow {
+    @apply absolute top-1/2 -translate-y-1/2;
+  }
+
+  .custom-title {
+    @apply text-center mt-2;
+  }
+}
+
+/* Responsive */
+@media (max-width:740px) {
+  .active p {
+    @apply text-white bg-primary;
+  }
+}
+
+/* Ẩn thanh cuộn */
+::-webkit-scrollbar {
+  @apply hidden;
+}
+
+/* 🌞 Mặt trời di chuyển nhẹ */
+@keyframes sunMove {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(20px); }
+}
+.animate-sunMove {
+  animation: sunMove 8s ease-in-out infinite;
+}
+
+/* ☁️ Mây bay */
+.cloud {
+  position: absolute;
+  background: #fff;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: cloudMove 60s linear infinite;
+}
+.cloud::before, .cloud::after {
+  content: '';
+  position: absolute;
+  background: #fff;
+  border-radius: 50%;
+}
+.cloud1 {
+  width: 120px; height: 70px;
+  top: 100px; left: -200px;
+  animation-delay: 0s;
+}
+.cloud2 {
+  width: 150px; height: 80px;
+  top: 180px; left: -300px;
+  animation-delay: 15s;
+}
+.cloud3 {
+  width: 100px; height: 60px;
+  top: 220px; left: -250px;
+  animation-delay: 30s;
+}
+.cloud::before {
+  width: 80px; height: 80px;
+  top: -20px; left: 10px;
+}
+.cloud::after {
+  width: 100px; height: 100px;
+  top: -30px; right: 10px;
+}
+@keyframes cloudMove {
+  from { transform: translateX(0); }
+  to { transform: translateX(130vw); }
+}
+
+/* 🐦 Chim bay */
+.bird {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: url('/bird.png') no-repeat center/contain;
+  animation: fly 20s linear infinite;
+}
+.bird1 { top: 150px; left: -50px; animation-delay: 0s; }
+.bird2 { top: 220px; left: -80px; animation-delay: 8s; }
+@keyframes fly {
+  0% { transform: translateX(0) scale(1); }
+  50% { transform: translateX(50vw) scale(1.1); }
+  100% { transform: translateX(120vw) scale(1); }
+}
+
+/* 🌿 Cỏ rung */
+.grass {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 40px;
+  background: linear-gradient(to top, #228B22, #32CD32);
+  border-radius: 50% 50% 0 0;
+  animation: grassWave 3s ease-in-out infinite alternate;
+}
+@keyframes grassWave {
+  0% { transform: skewX(0deg); }
+  100% { transform: skewX(3deg); }
+}
+
+/* 🌳 Cây đơn giản */
+.tree {
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  width: 40px;
+  height: 100px;
+  background: #5C4033;
+}
+.tree::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  left: -30px;
+  width: 100px;
+  height: 80px;
+  background: #2E8B57;
+  border-radius: 50%;
+}
+
+/* ✨ Fade in */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+
+/* index.css */
+
+/* Căn giữa toàn bộ slider */
+.custom-slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Chỉnh lại card nằm giữa */
+.custom-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Nút điều hướng giữa hai bên */
+.custom-arrow {
+  position: absolute;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
+
+/* Căn lại phần text phía dưới */
+.custom-title {
+  text-align: center !important;
+  margin-top: 10px;
+}
+/* File: src/index.css */
+
+@keyframes subtle-zoom {
+  0%, 100% { transform: scale(1.05); }
+  50% { transform: scale(1.08); }
+}
+
+.animate-subtle-zoom {
+  animation: subtle-zoom 20s ease-in-out infinite;
+}
+
+/* Ẩn thanh cuộn cho mọi trình duyệt */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}

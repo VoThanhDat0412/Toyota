@@ -1,0 +1,255 @@
+[
+  {
+    "name": "Hà Nội",
+    "dealers": ["Đại lý Toyota Hà Nội 1", "Đại lý Toyota Hà Nội 2"]
+  },
+  {
+    "name": "TP Hồ Chí Minh",
+    "dealers": ["Đại lý Toyota Hồ Chí Minh 1", "Đại lý Toyota Hồ Chí Minh 2"]
+  },
+  {
+    "name": "Hải Phòng",
+    "dealers": ["Đại lý Toyota Hải Phòng"]
+  },
+  {
+    "name": "Đà Nẵng",
+    "dealers": ["Đại lý Toyota Đà Nẵng"]
+  },
+  {
+    "name": "Cần Thơ",
+    "dealers": ["Đại lý Toyota Cần Thơ"]
+  },
+  {
+    "name": "An Giang",
+    "dealers": ["Đại lý Toyota An Giang"]
+  },
+  {
+    "name": "Bà Rịa–Vũng Tàu",
+    "dealers": ["Đại lý Toyota Bà Rịa–Vũng Tàu"]
+  },
+  {
+    "name": "Bắc Giang",
+    "dealers": ["Đại lý Toyota Bắc Giang"]
+  },
+  {
+    "name": "Bắc Kạn",
+    "dealers": ["Đại lý Toyota Bắc Kạn"]
+  },
+  {
+    "name": "Bạc Liêu",
+    "dealers": ["Đại lý Toyota Bạc Liêu"]
+  },
+  {
+    "name": "Bắc Ninh",
+    "dealers": ["Đại lý Toyota Bắc Ninh"]
+  },
+  {
+    "name": "Bến Tre",
+    "dealers": ["Đại lý Toyota Bến Tre"]
+  },
+  {
+    "name": "Bình Định",
+    "dealers": ["Đại lý Toyota Bình Định"]
+  },
+  {
+    "name": "Bình Dương",
+    "dealers": ["Đại lý Toyota Bình Dương"]
+  },
+  {
+    "name": "Bình Phước",
+    "dealers": ["Đại lý Toyota Bình Phước"]
+  },
+  {
+    "name": "Bình Thuận",
+    "dealers": ["Đại lý Toyota Bình Thuận"]
+  },
+  {
+    "name": "Cà Mau",
+    "dealers": ["Đại lý Toyota Cà Mau"]
+  },
+  {
+    "name": "Cao Bằng",
+    "dealers": ["Đại lý Toyota Cao Bằng"]
+  },
+  {
+    "name": "Đắk Lắk",
+    "dealers": ["Đại lý Toyota Đắk Lắk"]
+  },
+  {
+    "name": "Đắk Nông",
+    "dealers": ["Đại lý Toyota Đắk Nông"]
+  },
+  {
+    "name": "Điện Biên",
+    "dealers": ["Đại lý Toyota Điện Biên"]
+  },
+  {
+    "name": "Đồng Nai",
+    "dealers": ["Đại lý Toyota Đồng Nai"]
+  },
+  {
+    "name": "Đồng Tháp",
+    "dealers": ["Đại lý Toyota Đồng Tháp"]
+  },
+  {
+    "name": "Gia Lai",
+    "dealers": ["Đại lý Toyota Gia Lai"]
+  },
+  {
+    "name": "Hà Giang",
+    "dealers": ["Đại lý Toyota Hà Giang"]
+  },
+  {
+    "name": "Hà Nam",
+    "dealers": ["Đại lý Toyota Hà Nam"]
+  },
+  {
+    "name": "Hà Tĩnh",
+    "dealers": ["Đại lý Toyota Hà Tĩnh"]
+  },
+  {
+    "name": "Hải Dương",
+    "dealers": ["Đại lý Toyota Hải Dương"]
+  },
+  {
+    "name": "Hậu Giang",
+    "dealers": ["Đại lý Toyota Hậu Giang"]
+  },
+  {
+    "name": "Hòa Bình",
+    "dealers": ["Đại lý Toyota Hòa Bình"]
+  },
+  {
+    "name": "Hưng Yên",
+    "dealers": ["Đại lý Toyota Hưng Yên"]
+  },
+  {
+    "name": "Khánh Hòa",
+    "dealers": ["Đại lý Toyota Khánh Hòa"]
+  },
+  {
+    "name": "Kiên Giang",
+    "dealers": ["Đại lý Toyota Kiên Giang"]
+  },
+  {
+    "name": "Kon Tum",
+    "dealers": ["Đại lý Toyota Kon Tum"]
+  },
+  {
+    "name": "Lai Châu",
+    "dealers": ["Đại lý Toyota Lai Châu"]
+  },
+  {
+    "name": "Lâm Đồng",
+    "dealers": ["Đại lý Toyota Lâm Đồng"]
+  },
+  {
+    "name": "Lạng Sơn",
+    "dealers": ["Đại lý Toyota Lạng Sơn"]
+  },
+  {
+    "name": "Lào Cai",
+    "dealers": ["Đại lý Toyota Lào Cai"]
+  },
+  {
+    "name": "Long An",
+    "dealers": ["Đại lý Toyota Long An"]
+  },
+  {
+    "name": "Nam Định",
+    "dealers": ["Đại lý Toyota Nam Định"]
+  },
+  {
+    "name": "Nghệ An",
+    "dealers": ["Đại lý Toyota Nghệ An"]
+  },
+  {
+    "name": "Ninh Bình",
+    "dealers": ["Đại lý Toyota Ninh Bình"]
+  },
+  {
+    "name": "Ninh Thuận",
+    "dealers": ["Đại lý Toyota Ninh Thuận"]
+  },
+  {
+    "name": "Phú Thọ",
+    "dealers": ["Đại lý Toyota Phú Thọ"]
+  },
+  {
+    "name": "Phú Yên",
+    "dealers": ["Đại lý Toyota Phú Yên"]
+  },
+  {
+    "name": "Quảng Bình",
+    "dealers": ["Đại lý Toyota Quảng Bình"]
+  },
+  {
+    "name": "Quảng Nam",
+    "dealers": ["Đại lý Toyota Quảng Nam"]
+  },
+  {
+    "name": "Quảng Ninh",
+    "dealers": ["Đại lý Toyota Quảng Ninh"]
+  },
+  {
+    "name": "Quảng Ngãi",
+    "dealers": ["Đại lý Toyota Quảng Ngãi "]
+  }
+  ,
+  {
+    "name": "Quảng Trị",
+    "dealers": ["Đại lý Toyota Quảng Trị"]
+  },
+  {
+    "name": "Sóc Trăng",
+    "dealers": ["Đại lý Toyota Sóc Trăng"]
+  },
+  {
+    "name": "Sơn La",
+    "dealers": ["Đại lý Toyota Sơn La"]
+  },
+  {
+    "name": "Tây Ninh",
+    "dealers": ["Đại lý Toyota Tây Ninh"]
+  },
+  {
+    "name": "Thái Bình",
+    "dealers": ["Đại lý Toyota Thái Bình"]
+  },
+  {
+    "name": "Thái Nguyên",
+    "dealers": ["Đại lý Toyota Thái Nguyên"]
+  },
+  {
+    "name": "Thanh Hóa",
+    "dealers": ["Đại lý Toyota Thanh Hóa"]
+  },
+  {
+    "name": "Thừa Thiên–Huế",
+    "dealers": ["Đại lý Toyota Thừa Thiên–Huế"]
+  },
+  {
+    "name": "Tiền Giang",
+    "dealers": ["Đại lý Toyota Tiền Giang"]
+  },
+  {
+    "name": "Trà Vinh",
+    "dealers": ["Đại lý Toyota Trà Vinh"]
+  },
+  {
+    "name": "Tuyên Quang",
+    "dealers": ["Đại lý Toyota Tuyên Quang"]
+  },
+  {
+    "name": "Vĩnh Long",
+    "dealers": ["Đại lý Toyota Vĩnh Long"]
+  },
+  {
+    "name": "Vĩnh Phúc",
+    "dealers": ["Đại lý Toyota Vĩnh Phúc"]
+  },
+  {
+    "name": "Yên Bái",
+    "dealers": ["Đại lý Toyota Yên Bái"]
+  }
+]
